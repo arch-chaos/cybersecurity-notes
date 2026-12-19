@@ -43,7 +43,7 @@ This repository serves as a structured log of **methodologies, commands, and tak
 
 | Platform | Track / Category | Focus Area | Status | Notes |
 | :--- | :--- | :--- | :---: | :---: |
-| **OverTheWire** | **Bandit** (0–32) | Linux CLI, SSH, Permissions, Cron, Git | ![In Progress](https://img.shields.io/badge/In%20Progress-5%2F33-yellow?style=flat-square) | [View Notes](./overthewire-bandit/README.md) |
+| **OverTheWire** | **Bandit** (0–32) | Linux CLI, SSH, Permissions, Cron, Git | ![Completed](https://img.shields.io/badge/Completed-33%2F33-brightgreen?style=flat-square) | [View Notes](./overthewire-bandit/README.md) |
 | **OverTheWire** | **Natas** | Server-side Web Security (PHP, SQLi, XSS) | ![Planned](https://img.shields.io/badge/Planned-0%2F33-lightgrey?style=flat-square) | `Coming Soon` |
 | **picoCTF** | **General / Web / Crypto** | Automation, Forensics, Python Scripting | ![Planned](https://img.shields.io/badge/Planned-Up%20Next-lightgrey?style=flat-square) | `Coming Soon` |
 | **PortSwigger** | **Web Security Academy** | OWASP Top 10, Burp Suite, AppSec Labs | ![Planned](https://img.shields.io/badge/Planned-Up%20Next-lightgrey?style=flat-square) | `Coming Soon` |
