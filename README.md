@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner (Replace URL or add your own ./assets/banner.png) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b46,100:00ff88&height=200&section=header&text=Cybersecurity%20Notes&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Hands-on%20Wargames,%20CTFs,%20Web%20Security%20%26%20Linux%20Methodology&descAlignY=58&descSize=16" width="100%" alt="Cybersecurity Notes Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00ff9c&height=180&section=header&text=Cybersecurity%20Notes&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Wargames%20%7C%20CTFs%20%7C%20AppSec%20Lab&descAlignY=60&descSize=18" width="100%" alt="Cybersecurity Notes Banner" />
 
 <br/>
 
